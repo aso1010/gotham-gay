@@ -1,7 +1,7 @@
 # Gotham Gay
 
-Standalone JOANNE / WILSON artwork for gothamgay.com and www.gothamgay.com.
+Redirects gothamgay.com and www.gothamgay.com to https://theangel.biz/ with HTTP 301. All paths go to the personal site's homepage.
 
-The uploaded page is preserved in index.html and imported as text by worker.js. The Worker returns the page directly without redirecting to theangel.biz.
+The previous artwork and downloads remain archived in this repository. The Worker serves the redirect for every request.
 
 Cloudflare Worker: broad-boat-bc33. Deploy command: npx wrangler deploy.
