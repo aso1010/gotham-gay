@@ -3,7 +3,7 @@ export default {
     return new Response(null, {
       status: 301,
       headers: {
-        Location: 'https://theangel.biz/',
+        Location: 'https://argelysoriach.com/',
         'Cache-Control': 'no-cache',
       },
     });
